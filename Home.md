@@ -2,7 +2,7 @@
 # Novosti
 ## 🆕 Dodane Nove Stranice u Wiki
 
-Nedavno smo ažurirali dvije nove stranice u naš GitHub Wiki kako bismo proširili dokumentaciju i pružili detaljnije informacije. Pogledajte ih u nastavku!
+Nedavno smo ažurirali dvije nove stranice u našem GitHub Wikiju kako bismo proširili dokumentaciju i pružili detaljnije informacije. Pogledajte ih u nastavku!
 
 ---
 
