@@ -20,6 +20,13 @@ Kolega [Benjamin](https://github.com/BenjaminTeskera) napravio je commit dijagra
 
 ---
 
+### 📄 Kako radi?: [Obrazac korištenja](https://github.com/ivandoslic-fer/StyleTrack/wiki/Kako-radi%3F#prototip-in-progress)
+**Opis:** Stvoren je usecase dijagram.  
+
+Stvoren prototip dijagrama koji je potrebno dovršiti uz konzultiranje s timom.
+
+---
+
 Slobodno istražite ove nove dodatke, i javite nam ako imate bilo kakve povratne informacije, pitanja ili prijedloge. Pritiskom na "ER Dijagram" i "UML Dijagram" možete otvoriti novonastale stranice. :)
 
 ---
