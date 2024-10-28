@@ -1,6 +1,6 @@
 # Kako radi?
 ## Oćenito
-Na ovoj stranici nalaziti će se useCase dijagrami (obrasci korištenja) za programsko rješenje
+Na ovoj stranici nalaziti će se usecase dijagrami (obrasci korištenja) za programsko rješenje
 
 ## Generalni obrazac korištenja
 ### 🚧⏳🔄🔜Prototip (In Progress)
