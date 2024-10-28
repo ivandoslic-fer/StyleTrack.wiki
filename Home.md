@@ -7,7 +7,7 @@ Nedavno smo ažurirali dvije nove stranice u našem GitHub Wikiju kako bismo pro
 ---
 
 ### 📄 Baza podataka: [ER Dijagram](https://github.com/ivandoslic-fer/StyleTrack/wiki/Baza-podataka#er-model)
-**Opis:** Dodana je prva verzija UML dijagrama za bazu podataka.  
+**Opis:** Dodana je prva verzija ER dijagrama za bazu podataka.  
 
 Ovaj dijagram je vjerojatno samo privremen i biti će ažuriran po zahtjevima priliko stvaranja aplikacije.
 
