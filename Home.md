@@ -1,4 +1,4 @@
-# Welcome to the StyleTrack wiki!
+# Dobrodošli na StyleTrack wiki!
 # Novosti
 ## 🆕 Dodane Nove Stranice u Wiki
 
