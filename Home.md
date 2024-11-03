@@ -2,12 +2,16 @@
 # Novosti
 ## 🆕 Popravljene greške od prošlog tjedna
 
+### Ukratko
+
 Na branchu docdev nalaze se ažurirane datoteke dijagrama koje smo prošli tjedan napravili. Svi zadaci odrađeni su kako je rečeno.
 Stranice [ER Dijagram](https://github.com/ivandoslic-fer/StyleTrack/wiki/Baza-podataka), [UML Dijagram](https://github.com/ivandoslic-fer/StyleTrack/wiki/Backend), [Obrazac korištenja](https://github.com/ivandoslic-fer/StyleTrack/wiki/Kako-radi%3F) biti će ažurirane prema izmjenama svih tih podataka. 😃
+
 ---
 > 🗓️ *Objavljeno dana [03.11.2024.]*
 > 📣 *Za sve novosti pratite ovu početnu stranicu.*
 --- 
+
 ## Dodane Nove Stranice u Wiki
 
 Nedavno smo ažurirali dvije nove stranice u našem GitHub Wikiju kako bismo proširili dokumentaciju i pružili detaljnije informacije. Pogledajte ih u nastavku!
