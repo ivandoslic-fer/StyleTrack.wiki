@@ -2,7 +2,7 @@
 # Novosti
 ---
 ## 🆕 Popravljene greške od prošlog tjedna
----
+
 ### Ukratko
 
 Na branchu docdev nalaze se ažurirane datoteke dijagrama koje smo prošli tjedan napravili. Svi zadaci odrađeni su kako je rečeno.
@@ -17,7 +17,6 @@ Stranice [ER Dijagram](https://github.com/ivandoslic-fer/StyleTrack/wiki/Baza-po
 
 Nedavno smo ažurirali dvije nove stranice u našem GitHub Wikiju kako bismo proširili dokumentaciju i pružili detaljnije informacije. Pogledajte ih u nastavku!
 
----
 
 ### 📄 Baza podataka: [ER Dijagram](https://github.com/ivandoslic-fer/StyleTrack/wiki/Baza-podataka#er-model)
 **Opis:** Dodana je prva verzija ER dijagrama za bazu podataka.  
