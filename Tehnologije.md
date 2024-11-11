@@ -18,6 +18,6 @@
 
 ### Ostale komponente i alati
 - **JWT i Cookie-based autentifikacija**: Korisnička autentifikacija održava se putem JWT-a, pohranjenog u kolačićima na frontend strani, kako bi se postigao siguran prijenos tokena između korisnika i servera.
-- **Leaflet i OpenStreetMap*: Prikazivanje mape unutar aplikacije ostvaruje se koristeći Leaflet library za React, a mapa i podaci o mapi se dohvaćaju preko otvorenog OpenStreetMap servera.
+- **Leaflet i OpenStreetMap**: Prikazivanje mape unutar aplikacije ostvaruje se koristeći Leaflet library za React, a mapa i podaci o mapi se dohvaćaju preko otvorenog OpenStreetMap servera.
 
 Ova struktura omogućava nam stabilan razvoj, sigurnu autentifikaciju i jednostavno održavanje aplikacije, pružajući korisnicima optimalno iskustvo unutar digitalnog ormara.
