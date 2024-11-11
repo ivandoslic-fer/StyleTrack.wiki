@@ -137,7 +137,7 @@ Obrazac uporabe C9:
 
 ---
 
-Dijagrami razreda:
+# Dijagrami razreda
 
 Razredi za autenficikaciju korisnika:
 
