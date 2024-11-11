@@ -139,10 +139,14 @@ Obrazac uporabe C9:
 
 # Dijagrami razreda
 
-Razredi za autenficikaciju korisnika:
+## Razredi za autenficikaciju korisnika:
 
 ![Razredi autentifikacije](https://github.com/ivandoslic-fer/StyleTrack/blob/devdoc/Dokumentacija/Dijagrami/AuthClasses.png)
 
-Razredi korisnika
+Autentifikacija se ostvaruje koristeći Spring Security Framework koji nam Spring Boot pruža. Konfiguracija sigurnosti tj. autentifikacije i autorizacije ostvaruje se u razredu SecurityConfig. U konfiguaciju su uključeni i razred JwtAuthentificationFilter koji je sloj kroz koji svi zahtjevi trebaju proći ukoliko se pokušava dohvatiti "zaštićen" podatak. JwtAuthentificationFilter koristi StyleTrackUserDetails koji je nasljeđen iz UserDetails klase koju Spring Security koristi. To su osnovni podaci o korisniku na osnovu kojih se korisnik "prepoznaje" (tko je taj korisnik, koje su mu ovlasi). StyleTrackUserDetails korisnika temelji na osnovu entiteta User iz baze podataka. Razred User sadrži sve podatke vezane uz korisnika i modelira sam entitet u bazi podataka koji opisuje korisnika. SecurityConfig također koristi OAuth2AuthenticationSuccessHandler koji definira kako se aplikacija (backend) ponaša kada vanjski sustav za autentifikaciju poput GitHubu potvrdi da je korisnik uspješno autoriziran. Taj razred stvara novog korisnika na temelju podataka koje je dobio od vanjskog autorizacijskog servisa i upućuje korisnika nazad na frontend naše aplikacije kada je prijava/registracija uspješna. Frontend (korisnička aplikacija) pristupa prijavi i registracije putem endpointa /api/login, /api/register, /oauth2/**, endpointi login i register definirani su u razredu AuthController, a endpointi /oauth2/** definirani su od strane OAuth2Client libraryja i automatski preusmjerava korisnika na vanjski servis za autorizaciju.
+
+## Razredi korisnika
 
 ![Razredi korisnika](https://github.com/ivandoslic-fer/StyleTrack/blob/devdoc/Dokumentacija/Dijagrami/UsersClassification.png)
+
+Razredi korisnika definiraju korisnika u bazi podataka i u aplikaciji. Korisnik je generalno definiran razredom User koji ima sve članske varijable vezane uz pojedinog korisnika. Eventualno neki korisnik može biti Advertiser tada je uz njegov entitet vezom 1:1 povezan i entitet AdvertiserProfile koji definira sve atribute vezane u oglašivača. Razred Role predstavlja entitet role (tj. ovlasti) pojednog korisnika u aplikaciji. Jedan korisnik može imati više rola, a na osnovu njih on dobiva pravo na pristup određenim endpointima u backend aplikaciji.
