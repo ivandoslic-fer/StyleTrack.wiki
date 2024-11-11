@@ -134,3 +134,15 @@ Obrazac uporabe C9:
 |               | 3. Ako se radi o dodavanju artikla, korisnik unese sve potrebne karakteristike |
 |               | 4. Aplikacija spremi promjene u oglašivačevoj galeriji artikala |
 | Opis mogućih odstupanja | 3.a) Oglašivač nije unio sve potrebne karakteristike za artikl koji želi dodati pa ga aplikacija obavještava o tome |
+
+---
+
+Dijagrami razreda:
+
+Razredi za autenficikaciju korisnika:
+
+![Razredi autentifikacije](https://github.com/ivandoslic-fer/StyleTrack/blob/devdoc/Dokumentacija/Dijagrami/AuthClasses.png)
+
+Razredi korisnika
+
+![Razredi korisnika](https://github.com/ivandoslic-fer/StyleTrack/blob/devdoc/Dokumentacija/Dijagrami/UsersClassification.png)
