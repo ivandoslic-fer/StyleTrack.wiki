@@ -4,4 +4,4 @@
 # Virtualni ormar
 ##### Tim: <TG03.4>
 ##### StyleTrack
-##### Nastavnik: Vlado Sruk
+##### Nastavnik: Alan Jović
