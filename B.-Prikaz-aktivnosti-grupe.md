@@ -29,30 +29,30 @@
 | Stavke                                | Lucija Bralić | Marko Lujo | Benjamin Teskera | Ivan Džankić | Dominik Kos | Domagoj Radman | Ivan Došlić
 |---------------------------------------|---------|---------|---------|---------|---------|---------|---------|
 | Upravljanje projektom                 |         |         |         |         |         |         |         |
-| Opis projektnog zadatka               |         |         |         |         |         |         |         |
-| Funkcionalni zahtjevi                 |         |         |         |         |         |         |         |
-| Opis pojedinih obrazaca               |         |         |         |         |         |         |         |
+| Opis projektnog zadatka               |         |         |         |         |    2    |         |         |
+| Funkcionalni zahtjevi                 |         |         |         |         |    5    |         |         |
+| Opis pojedinih obrazaca               |         |         |         |         |    3    |         |         |
 | Dijagram obrazaca                     |         |         |         |         |         |         |         |
 | Sekvencijski dijagrami                |         |    1    |    7    |         |         |         |         |
-| Opis ostalih zahtjeva                 |         |         |         |         |         |         |         |
+| Opis ostalih zahtjeva                 |         |         |         |         |    3    |         |         |
 | Arhitektura i dizajn sustava          |         |    15   |    25   |         |         |         |         |
 | Baza podataka                         |         |         |         |         |         |         |         |
 | Dijagram razreda                      |         |    4    |         |         |         |         |         |
 | Dijagram stanja                       |         |    1    |    7    |         |         |         |         |
 | Dijagram aktivnosti                   |         |    5    |         |         |         |         |         |
 | Dijagram komponenti                   |         |         |         |         |         |         |         |
-| Korištene tehnologije i alati         |         |         |         |         |         |         |         |
+| Korištene tehnologije i alati         |         |         |         |         |    1    |         |         |
 | Ispitivanje programskog rješenja      |         |         |    1    |         |         |         |         |
 | Dijagram razmještaja                  |         |         |         |         |         |         |         |
 | Upute za puštanje u pogon             |         |         |         |         |         |         |         |
-| Dnevnik sastajanja                    |         |         |         |         |         |         |         |
-| Zaključak i budući rad                |         |         |         |         |         |         |         |
-| Popis literature                      |         |         |         |         |         |         |         |
-| Dodatne stavke kako ste podijelili    |         |         |         |         |         |         |         |
+| Dnevnik sastajanja                    |         |         |         |         |    1    |         |         |
+| Zaključak i budući rad                |         |         |         |         |    1    |         |         |
+| Popis literature                      |         |         |         |         |    1    |         |         |
+| Dodatne stavke kako ste podijelili    |         |         |         |         |   15    |         |         |
 | Izrada početne stranice               |         |         |         |         |         |         |         |
 | Izrada baze podataka                  |         |    1    |         |         |         |         |         |
 | Spajanje s bazom podataka             |         |    3    |         |         |         |         |         |
-| Izrada prezentacije                   |         |         |         |         |         |         |         |
+| Izrada prezentacije                   |         |         |         |         |    2    |         |         |
 
 # Dijagram pregleda promjena
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
