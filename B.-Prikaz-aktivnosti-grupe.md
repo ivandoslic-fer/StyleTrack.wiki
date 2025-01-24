@@ -50,8 +50,8 @@
 | Popis literature                      |         |         |         |         |    1    |         |         |
 | Dodatne stavke kako ste podijelili    |    3    |         |         |         |   15    |         |         |
 | Izrada početne stranice               |         |         |         |         |         |         |   10    |
-| Izrada baze podataka                  |         |    1    |         |         |         |         |    2    |
-| Spajanje s bazom podataka             |         |    3    |         |         |         |         |    1    |
+| Izrada baze podataka                  |         |    1    |    1    |         |         |         |    2    |
+| Spajanje s bazom podataka             |         |    3    |    1    |         |         |         |    1    |
 | Izrada prezentacije                   |         |         |         |         |    2    |         |         |
 
 # Dijagram pregleda promjena
