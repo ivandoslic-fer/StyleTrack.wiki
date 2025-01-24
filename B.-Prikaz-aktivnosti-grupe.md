@@ -33,12 +33,12 @@
 | Funkcionalni zahtjevi                 |         |         |         |         |         |         |         |
 | Opis pojedinih obrazaca               |         |         |         |         |         |         |         |
 | Dijagram obrazaca                     |         |         |         |         |         |         |         |
-| Sekvencijski dijagrami                |         |         |    5    |         |         |         |         |
+| Sekvencijski dijagrami                |         |         |    6    |         |         |         |         |
 | Opis ostalih zahtjeva                 |         |         |         |         |         |         |         |
 | Arhitektura i dizajn sustava          |         |         |         |         |         |         |         |
 | Baza podataka                         |         |         |         |         |         |         |         |
 | Dijagram razreda                      |         |         |         |         |         |         |         |
-| Dijagram stanja                       |         |         |    5    |         |         |         |         |
+| Dijagram stanja                       |         |         |    6    |         |         |         |         |
 | Dijagram aktivnosti                   |         |         |         |         |         |         |         |
 | Dijagram komponenti                   |         |         |         |         |         |         |         |
 | Korištene tehnologije i alati         |         |         |         |         |         |         |         |
@@ -48,7 +48,7 @@
 | Dnevnik sastajanja                    |         |         |         |         |         |         |         |
 | Zaključak i budući rad                |         |         |         |         |         |         |         |
 | Popis literature                      |         |         |         |         |         |         |         |
-| Dodatne stavke kako ste podijelili    |         |         |    20   |         |         |         |         |
+| Dodatne stavke kako ste podijelili    |         |         |         |         |         |         |         |
 | Izrada početne stranice               |         |         |         |         |         |         |         |
 | Izrada baze podataka                  |         |         |         |         |         |         |         |
 | Spajanje s bazom podataka             |         |         |    1    |         |         |         |         |
