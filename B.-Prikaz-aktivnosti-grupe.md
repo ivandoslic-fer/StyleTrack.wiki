@@ -48,7 +48,7 @@
 | Dnevnik sastajanja                    |         |         |         |         |    1    |         |         |
 | Zaključak i budući rad                |         |         |         |         |    1    |         |         |
 | Popis literature                      |         |         |         |         |    1    |         |         |
-| Dodatne stavke kako ste podijelili    |    3    |         |         |         |   15    |         |         |
+| Dodatne stavke kako ste podijelili    |    3    |         |    3    |         |   15    |         |         |
 | Izrada početne stranice               |         |         |         |         |         |         |   10    |
 | Izrada baze podataka                  |         |    1    |    1    |         |         |         |    2    |
 | Spajanje s bazom podataka             |         |    3    |    1    |         |         |         |    1    |
