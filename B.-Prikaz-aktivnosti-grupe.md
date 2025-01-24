@@ -33,12 +33,12 @@
 | Funkcionalni zahtjevi                 |         |         |         |         |         |         |         |
 | Opis pojedinih obrazaca               |         |         |         |         |         |         |         |
 | Dijagram obrazaca                     |         |         |         |         |         |         |         |
-| Sekvencijski dijagrami                |         |         |    6    |         |         |         |         |
+| Sekvencijski dijagrami                |         |         |    7    |         |         |         |         |
 | Opis ostalih zahtjeva                 |         |         |         |         |         |         |         |
 | Arhitektura i dizajn sustava          |         |         |    25   |         |         |         |         |
 | Baza podataka                         |         |         |         |         |         |         |         |
 | Dijagram razreda                      |         |         |         |         |         |         |         |
-| Dijagram stanja                       |         |         |    6    |         |         |         |         |
+| Dijagram stanja                       |         |         |    7    |         |         |         |         |
 | Dijagram aktivnosti                   |         |         |         |         |         |         |         |
 | Dijagram komponenti                   |         |         |         |         |         |         |         |
 | Korištene tehnologije i alati         |         |         |         |         |         |         |         |
