@@ -35,22 +35,22 @@
 | Dijagram obrazaca                     |    5    |         |         |         |         |         |         |
 | Sekvencijski dijagrami                |         |    1    |    7    |         |         |         |         |
 | Opis ostalih zahtjeva                 |         |         |         |         |    3    |         |         |
-| Arhitektura i dizajn sustava          |    7    |    15   |    20   |         |         |         |   10    |
-| Baza podataka                         |         |         |         |         |         |         |    3    |
+| Arhitektura i dizajn sustava          |    7    |    15   |    20   |   10    |         |         |   10    |
+| Baza podataka                         |         |         |         |    1    |         |         |    3    |
 | Dijagram razreda                      |         |    4    |         |         |         |         |         |
 | Dijagram stanja                       |         |    1    |    7    |         |         |         |         |
 | Dijagram aktivnosti                   |         |    5    |         |         |         |         |         |
 | Dijagram komponenti                   |    4    |         |         |         |         |         |         |
 | Korištene tehnologije i alati         |         |         |         |         |    1    |         |    2    |
-| Ispitivanje programskog rješenja      |         |         |    1    |         |         |         |         |
+| Ispitivanje programskog rješenja      |         |         |    1    |    1    |         |         |         |
 | Dijagram razmještaja                  |    3    |         |         |         |         |         |         |
 | Upute za puštanje u pogon             |         |         |         |         |         |         |    1    |
 | Dnevnik sastajanja                    |         |         |         |         |    1    |         |         |
 | Zaključak i budući rad                |         |         |         |         |    1    |         |         |
 | Popis literature                      |         |         |         |         |    1    |         |         |
-| Dodatne stavke kako ste podijelili    |    3    |         |    3    |         |   15    |         |         |
-| Izrada početne stranice               |         |         |         |         |         |         |   10    |
-| Izrada baze podataka                  |         |    1    |    1    |         |         |         |    2    |
+| Dodatne stavke kako ste podijelili    |    3    |         |    3    |    3    |   15    |         |         |
+| Izrada početne stranice               |         |         |         |    2    |         |         |   10    |
+| Izrada baze podataka                  |         |    1    |    1    |    1    |         |         |    2    |
 | Spajanje s bazom podataka             |         |    3    |    1    |         |         |         |    1    |
 | Izrada prezentacije                   |         |         |         |         |    2    |         |         |
 
