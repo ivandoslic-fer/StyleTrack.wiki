@@ -35,7 +35,7 @@
 | Dijagram obrazaca                     |         |         |         |         |         |         |         |
 | Sekvencijski dijagrami                |         |         |    6    |         |         |         |         |
 | Opis ostalih zahtjeva                 |         |         |         |         |         |         |         |
-| Arhitektura i dizajn sustava          |         |         |         |         |         |         |         |
+| Arhitektura i dizajn sustava          |         |         |    25   |         |         |         |         |
 | Baza podataka                         |         |         |         |         |         |         |         |
 | Dijagram razreda                      |         |         |         |         |         |         |         |
 | Dijagram stanja                       |         |         |    6    |         |         |         |         |
@@ -51,7 +51,7 @@
 | Dodatne stavke kako ste podijelili    |         |         |         |         |         |         |         |
 | Izrada početne stranice               |         |         |         |         |         |         |         |
 | Izrada baze podataka                  |         |         |         |         |         |         |         |
-| Spajanje s bazom podataka             |         |         |    1    |         |         |         |         |
+| Spajanje s bazom podataka             |         |         |         |         |         |         |         |
 | Izrada prezentacije                   |         |         |         |         |         |         |         |
 
 # Dijagram pregleda promjena
