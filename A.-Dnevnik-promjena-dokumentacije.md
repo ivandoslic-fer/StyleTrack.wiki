@@ -13,8 +13,9 @@ Rev. | Opis promjene/dodatka | Autori | Datum
 11 | Napravljen dijagram arhitekture sustava  | Ivan Došlić  | 15.11.2024
 12 | Napravljen dijagram stanja  | Benjamin Teskera  | 19.1.2025
 13 | Napravljen dodatan dijagram stanja  | Benjamin Teskera  | 20.1.2025
-14 | Popunjena sva dokumentacija za drugu reviziju  | Dominik Kos  | 20.1.2025 - 25.1.2025
+14 | Popunjena sva dokumentacija za drugu reviziju  | Dominik Kos  | 20.1.2025 - 24.1.2025
 15 | Napravljeni dijagrami aktivnosti  | Marko Lujo  | 23.1.2025
+16 | Napravljeni dijagram komponenata i dijagram razmještaja  | Lucija Bralić  | 24.1.2025
 
 - ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
