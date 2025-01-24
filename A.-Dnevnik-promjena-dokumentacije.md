@@ -16,6 +16,7 @@ Rev. | Opis promjene/dodatka | Autori | Datum
 14 | Popunjena sva dokumentacija za drugu reviziju  | Dominik Kos  | 20.1.2025 - 24.1.2025
 15 | Napravljeni dijagrami aktivnosti  | Marko Lujo  | 23.1.2025
 16 | Napravljeni dijagram komponenata i dijagram razmještaja  | Lucija Bralić  | 24.1.2025
+17 | Dodani rezultati testiranja i upute za pokretanje aplikacije lokalno  | Ivan Došlić  | 24.1.2025
 
 - ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
