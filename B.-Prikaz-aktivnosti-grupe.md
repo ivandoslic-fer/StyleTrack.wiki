@@ -57,11 +57,11 @@
 # Dijagram pregleda promjena
 
  
-(https://github.com/ivandoslic-fer/StyleTrack/blob/new-diagrams/Dokumentacija/Dijagrami/Additions%20over%20time.png)
+![Additions graph](https://github.com/ivandoslic-fer/StyleTrack/blob/new-diagrams/Dokumentacija/Dijagrami/Additions%20over%20time.png)
 
-(https://github.com/ivandoslic-fer/StyleTrack/blob/new-diagrams/Dokumentacija/Dijagrami/Commits%20over%20time.png)
+![Commits graph](https://github.com/ivandoslic-fer/StyleTrack/blob/new-diagrams/Dokumentacija/Dijagrami/Commits%20over%20time.png)
 
-(https://github.com/ivandoslic-fer/StyleTrack/blob/new-diagrams/Dokumentacija/Dijagrami/Deletions%20over%20time.png)
+![Deletions graph](https://github.com/ivandoslic-fer/StyleTrack/blob/new-diagrams/Dokumentacija/Dijagrami/Deletions%20over%20time.png)
 
 # Ključni izazovi i rješenja
 
