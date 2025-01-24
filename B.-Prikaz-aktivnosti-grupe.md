@@ -33,13 +33,13 @@
 | Funkcionalni zahtjevi                 |         |         |         |         |         |         |         |
 | Opis pojedinih obrazaca               |         |         |         |         |         |         |         |
 | Dijagram obrazaca                     |         |         |         |         |         |         |         |
-| Sekvencijski dijagrami                |         |         |    7    |         |         |         |         |
+| Sekvencijski dijagrami                |         |    1    |    7    |         |         |         |         |
 | Opis ostalih zahtjeva                 |         |         |         |         |         |         |         |
-| Arhitektura i dizajn sustava          |         |         |    25   |         |         |         |         |
+| Arhitektura i dizajn sustava          |         |    15   |    25   |         |         |         |         |
 | Baza podataka                         |         |         |         |         |         |         |         |
-| Dijagram razreda                      |         |         |         |         |         |         |         |
-| Dijagram stanja                       |         |         |    7    |         |         |         |         |
-| Dijagram aktivnosti                   |         |         |         |         |         |         |         |
+| Dijagram razreda                      |         |    4    |         |         |         |         |         |
+| Dijagram stanja                       |         |    1    |    7    |         |         |         |         |
+| Dijagram aktivnosti                   |         |    5    |         |         |         |         |         |
 | Dijagram komponenti                   |         |         |         |         |         |         |         |
 | Korištene tehnologije i alati         |         |         |         |         |         |         |         |
 | Ispitivanje programskog rješenja      |         |         |    1    |         |         |         |         |
@@ -50,8 +50,8 @@
 | Popis literature                      |         |         |         |         |         |         |         |
 | Dodatne stavke kako ste podijelili    |         |         |         |         |         |         |         |
 | Izrada početne stranice               |         |         |         |         |         |         |         |
-| Izrada baze podataka                  |         |         |         |         |         |         |         |
-| Spajanje s bazom podataka             |         |         |         |         |         |         |         |
+| Izrada baze podataka                  |         |    1    |         |         |         |         |         |
+| Spajanje s bazom podataka             |         |    3    |         |         |         |         |         |
 | Izrada prezentacije                   |         |         |         |         |         |         |         |
 
 # Dijagram pregleda promjena
